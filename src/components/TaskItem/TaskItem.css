@@ -1,0 +1,64 @@
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  transition: 0.2s;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.task-item span {
+  font-size: 15px;
+  color: #333;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.action {
+    display: flex;
+    gap: 8px;
+}
+
+.action button {
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.complete-btn {
+    background: #e6f4ea;
+    color: #2e7d32;
+}
+
+.complete-btn:hover {
+    background: #c8e6c9;
+}
+
+.delete-btn {
+    background: #fdecea;
+    color: #c62828;
+}
+
+.delete-btn:hover {
+    background: #f8cfcf;
+}
+
+.action button:hover {
+  transform: scale(1.2);
+}
